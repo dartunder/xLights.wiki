@@ -1,1 +1,17 @@
+## FPP Connect
+
 So selecting "proxied" for UDP out for controllers that don't have any proxied controllers works to clear outputs, as none does not remove them.
+
+## Falcon
+
+![falcon_ref](https://github.com/dartunder/xLights/assets/135712229/f4df5c2e-b78e-4297-8d84-23269fc41cc4)
+[F16v3 Manual v1.02.pdf](https://github.com/dartunder/xLights/files/13464036/F16v3.Manual.v1.02.pdf)
+[F16V4 Manual.pdf](https://github.com/dartunder/xLights/files/13464037/F16V4.Manual.pdf)
+
+## HolidayCoro
+
+[HinksPix 16 Port Long Range Numbering.pdf](https://github.com/dartunder/xLights/files/13464038/HinksPix.16.Port.Long.Range.Numbering.pdf)
+
+## Networking
+
+![route add example](https://github.com/dartunder/xLights/assets/135712229/3d6b4c98-1658-46db-9be9-c8dda698a40d)
