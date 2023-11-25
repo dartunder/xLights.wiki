@@ -1,19 +1,23 @@
 ## Checklist
 
+-- xLights Controllers
 * Add FPP Player Only
 * Active = xLights Only for FPP devices
-* Enable: Auto Layout, Auto Size, Full xLights Control.
+* Enable Auto Layout, Auto Size, and Full xLights Control.
+* Set the proxy address for show networks
 
-* Set proxy address for show networks
+-- FPP Connect
+* Enable UDP if they have an "Active" Controller
+* Enable Proxies ( 2023.20 or higher )
+* Enable all models for the main player and local for devices with effects.  ( note: old models are not removed )
+* Enable media only on the main player ( manually remove MP3s from other devices )
+* Remove MP3s from other devices that don't need media
+* Remove old outputs and inputs, enable inputs, then fpp connect again to push the right data
 
-
-
-
-
-
-
-
-
+-- For any Controller or Layout Change
+* Upload Outputs
+* Render, Save
+* FPP Connect
 
 ### Known Issues
 
@@ -37,4 +41,6 @@ xLights Code Issues
 ## FPP
 
 * 7.3 Wifi Broken, Fixed in 7.3.1
+* Upgrade from version 5.x requires repeating the black upgrade button.
+
 
