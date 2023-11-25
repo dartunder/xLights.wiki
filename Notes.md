@@ -2,6 +2,10 @@
 
 So selecting "proxied" for UDP out for controllers that don't have any proxied controllers works to clear outputs, as none does not remove them.
 
+### xLights Wipe Settings
+
+"C:\Program Files\xLights\xLights.exe" /w
+
 ## Falcon
 
 ![terminator switches](https://github.com/dartunder/xLights/assets/135712229/aba22045-317f-4a41-bfe2-37a26cd2dac4)
