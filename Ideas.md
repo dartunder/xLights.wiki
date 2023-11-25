@@ -9,3 +9,11 @@ Track Custom/Preserved vs imported and delete/reset imported on push of "all" mo
 
 ## Don't crash on a missing playlist in scheduler
 
+
+## Multiple File Uploads for different devices
+
+fpp@FPP51:~ $ fsequtils -h
+"mf": "C:\\Users\\me\\OneDrive - TTCO\\Personal\\XL\\ChristmasShow\\Audio_Release\\1-08 Shiny.mp3",
+Step 1 add support to xsq files to specify additional media and target device
+Step 2 add "am" (additional media): "filename", ... to fseq files
+Step 3 update fpp connect to send the extra files.
