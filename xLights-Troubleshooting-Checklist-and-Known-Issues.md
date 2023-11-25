@@ -30,6 +30,7 @@ FPP Issues
 
 * FPPD Crash: Check for empty playlists and schedules with no playlist.
 * Outputs are not cleared when selecting NONE in fpp connect.
+* Use high-quality class 10 card 64-128 MB
 
 
 xLights Code Issues
