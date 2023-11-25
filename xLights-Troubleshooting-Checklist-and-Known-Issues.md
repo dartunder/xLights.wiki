@@ -19,8 +19,14 @@
 
 Device Issues
 
-* Holiday Coro : E131 only. Don't use DDP
-* AlphaPix : Disable Monitor
+* Holiday Coro: E131 only. Don't use DDP
+* AlphaPix: Disable Monitor
+
+FPP Issues
+
+* FPPD Crash: Check for empty playlists and schedules with no playlist.
+* Outputs are not cleared when selecting NONE in fpp connect.
+
 
 xLights Code Issues
 
