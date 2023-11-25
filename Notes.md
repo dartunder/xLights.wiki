@@ -26,3 +26,8 @@ So selecting "proxied" for UDP out for controllers that don't have any proxied c
 ## Colorlight
 
 Password: 168
+
+## USB 
+
+USB 3.0 are blue or marked SS
+
