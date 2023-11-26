@@ -9,6 +9,7 @@ Track Custom/Preserved vs imported and delete/reset imported on push of "all" mo
 
 ## Don't crash on a missing playlist in scheduler
 
+## Bulk Edit Sequences :  replace master
 
 ## Multiple File Uploads for different devices
 
