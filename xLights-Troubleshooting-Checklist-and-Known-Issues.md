@@ -44,4 +44,11 @@ xLights Code Issues
 * 7.3 Wifi Broken, Fixed in 7.3.1
 * Upgrade from version 5.x requires repeating the black upgrade button.
 
+## Cape Issues
+
+* disable oled screen in settings
+* remove oled screen from device
+* power on and re-try
+
+* reset output settings in system menu at the bottom.
 
