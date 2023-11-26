@@ -15,6 +15,10 @@ So selecting "proxied" for UDP out for controllers that don't have any proxied c
 [F16v3 Manual v1.02.pdf](https://github.com/dartunder/xLights/files/13464036/F16v3.Manual.v1.02.pdf)
 [F16V4 Manual.pdf](https://github.com/dartunder/xLights/files/13464037/F16V4.Manual.pdf)
 
+## Kulplights
+
+https://kulplights.com/firmwares/
+
 ## HolidayCoro
 
 [HinksPix 16 Port Long Range Numbering.pdf](https://github.com/dartunder/xLights/files/13464038/HinksPix.16.Port.Long.Range.Numbering.pdf)
