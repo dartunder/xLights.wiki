@@ -20,3 +20,7 @@ Step 1 add support to xsq files to specify additional media and target device
 Step 2 add "am" (additional media): "filename", ... to fseq files
 Step 3 update fpp connect to send the extra files.
 ```
+
+## Preset Group Presets
+see git hub https://github.com/smeighan/xLights/issues/4164
+
