@@ -26,6 +26,8 @@ Device Issues
 * Holiday Coro: E131 only. Don't use DDP
 * AlphaPix: Disable Monitor
 
+* LR AC.... maybe need shadow model and start on channel 3?
+
 FPP Issues
 
 * FPPD Crash: Check for empty playlists and schedules with no playlist.
