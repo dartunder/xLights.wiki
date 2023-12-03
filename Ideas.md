@@ -21,7 +21,7 @@ see git hub https://github.com/smeighan/xLights/issues/4164
 Alex B
  importing into video file instead of imported media per import name
 
-
+## Sequence ideas
 
 https://xlightsseq.com/sequences/happily-ever-after-magic-kingdom-version-disney-mash-up.651/
 
