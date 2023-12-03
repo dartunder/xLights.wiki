@@ -23,6 +23,11 @@ https://kulplights.com/firmwares/
 
 [HinksPix 16 Port Long Range Numbering.pdf](https://github.com/dartunder/xLights/files/13464038/HinksPix.16.Port.Long.Range.Numbering.pdf)
 
+AC Controllers : 16ac long range board
+Create Shadow Model : 2 config + 16 ac channels = 18 channels
+set smart type to ac16 remote 0/A
+enable universe per string
+
 ## Networking
 
 ![route add example](https://github.com/dartunder/xLights/assets/135712229/3d6b4c98-1658-46db-9be9-c8dda698a40d)
