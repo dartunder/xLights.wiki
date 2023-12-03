@@ -37,6 +37,7 @@ command prompt as administrator
 route add {192.168.10.0 - eth0 of fpp} mask 255.255.255.0 [192.168.1.39 - wlan0 of fpp] metric 1
 enable fpp advanced UI
 network, wlan0, enable forwarding
+-- potentially enable persistent route
 
 
 ## Colorlight
