@@ -16,3 +16,6 @@ Step 3 update fpp connect to send the extra files.
 ## Preset Group Presets
 see git hub https://github.com/smeighan/xLights/issues/4164
 
+
+## File import from mapping .
+Alex B
