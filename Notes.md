@@ -30,6 +30,9 @@ enable universe per string
 
 ## Networking
 
+Get IPV4 address
+ping -4 fpp.local 
+
 ![route add example](https://github.com/dartunder/xLights/assets/135712229/3d6b4c98-1658-46db-9be9-c8dda698a40d)
 
 ### Connect to San Device / Route Add
