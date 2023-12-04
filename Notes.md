@@ -19,6 +19,9 @@ So selecting "proxied" for UDP out for controllers that don't have any proxied c
 
 https://kulplights.com/firmwares/
 
+## BBB
+Hold S2 on startup to boot from SD card
+
 ## HolidayCoro
 
 [HinksPix 16 Port Long Range Numbering.pdf](https://github.com/dartunder/xLights/files/13464038/HinksPix.16.Port.Long.Range.Numbering.pdf)
