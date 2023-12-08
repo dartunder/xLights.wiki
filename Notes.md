@@ -61,3 +61,6 @@ USB 3.0 are blue or marked SS
 ## DHCP Sever
 https://sourceforge.net/projects/dhcpserver/
 
+## Uninstall error... try the old way...
+Windows Key, then start typing “Control Panel”, Click on Programs/Uninstall a Program
+
