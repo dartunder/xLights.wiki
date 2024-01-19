@@ -64,3 +64,5 @@ https://sourceforge.net/projects/dhcpserver/
 ## Uninstall error... try the old way...
 Windows Key, then start typing “Control Panel”, Click on Programs/Uninstall a Program
 
+## Mac Version Beta
+https://testflight.apple.com/join/LT2Eppmr
